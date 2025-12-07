@@ -1,0 +1,14 @@
+name: GeliştirVePopülerOl
+version: 1.0
+main: dev.spoyraz.gvp.Main
+api-version: 1.8 
+author: wss://SPoyraz.eagler.host
+
+commands:
+  setspawn:
+    description: Lobi noktasını ayarlar.
+    usage: /setspawn
+    permission: gvp.admin
+  lobby:
+    description: Lobiye ışınlanır.
+    usage: /lobby
